@@ -65,5 +65,10 @@ Ambas aplicaciones se comunican mediante un servidor central que:
 - Lista de Pedidos
 - Detalle de Pedido
 
-![wireframe](https://i.pinimg.com/1200x/9e/98/83/9e9883a6ffccbda55914e039f690c0f8.jpg)
+### Aplicación Android
 
+![wireframe android](https://i.pinimg.com/1200x/9e/98/83/9e9883a6ffccbda55914e039f690c0f8.jpg)
+
+### Aplicación de Escritorio
+
+![wireframe desktop](https://i.pinimg.com/1200x/02/41/8c/02418c2bb908b11ab97048f248ca10f7.jpg)
