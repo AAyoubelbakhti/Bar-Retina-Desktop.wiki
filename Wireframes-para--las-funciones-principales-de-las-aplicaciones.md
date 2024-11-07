@@ -64,5 +64,5 @@ Ambas aplicaciones se comunican mediante un servidor central que:
 ### Aplicación de Escritorio
 - Lista de Pedidos
 - Detalle de Pedido
-
+![wireframe](https://pin.it/4RXm0zzJW)
 
