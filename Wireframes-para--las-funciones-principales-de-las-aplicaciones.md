@@ -67,8 +67,8 @@ Ambas aplicaciones se comunican mediante un servidor central que:
 
 ### Aplicación Android
 
-![wireframe android](https://i.pinimg.com/1200x/9e/98/83/9e9883a6ffccbda55914e039f690c0f8.jpg)
+![wireframe android](https://i.pinimg.com/736x/95/10/58/95105871c6fa171081e407460f289af7.jpg)
 
 ### Aplicación de Escritorio
 
-![wireframe desktop](https://i.pinimg.com/1200x/02/41/8c/02418c2bb908b11ab97048f248ca10f7.jpg)
+![wireframe desktop](https://i.pinimg.com/736x/e6/2b/44/e62b44b841d896078fe5af9c877e06e1.jpg)
